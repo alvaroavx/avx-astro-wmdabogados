@@ -18,7 +18,7 @@ const nextRoute = CARD_ROUTES[currentIndex + 1] ?? null;
   <div class="mx-auto flex w-full items-center justify-between px-3 md:px-5">
     <a
       class:list={[
-        "pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-petroleo/25 bg-white/90 text-lg text-petroleo shadow-sm backdrop-blur focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-petroleo md:h-11 md:w-11 md:text-xl",
+        "pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-accent/35 bg-white/90 text-lg text-petroleo shadow-sm backdrop-blur focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:h-11 md:w-11 md:text-xl",
         !previousRoute && "pointer-events-none opacity-30",
       ]}
       aria-label="Ir a tarjeta anterior"
@@ -28,7 +28,7 @@ const nextRoute = CARD_ROUTES[currentIndex + 1] ?? null;
       <span aria-hidden="true">&larr;</span>
     </a>
 
-    <div class="pointer-events-auto flex items-center gap-2 rounded-full border border-petroleo/20 bg-white/90 px-3 py-1.5 text-xs text-petroleo shadow-sm backdrop-blur md:gap-3 md:px-4 md:py-2 md:text-sm">
+    <div class="pointer-events-auto flex items-center gap-2 rounded-full border border-accent/30 bg-white/90 px-3 py-1.5 text-xs text-petroleo shadow-sm backdrop-blur md:gap-3 md:px-4 md:py-2 md:text-sm">
       <span aria-live="polite" aria-atomic="true">{currentIndex + 1}/{CARD_ROUTES.length}</span>
       <ul class="hidden items-center gap-2 sm:flex" role="list">
         {CARD_ROUTES.map((route, index) => (
@@ -39,8 +39,8 @@ const nextRoute = CARD_ROUTES[currentIndex + 1] ?? null;
               aria-current={index === currentIndex ? "page" : undefined}
               data-card-target={route.path}
               class:list={[
-                "block h-2.5 w-2.5 rounded-full border border-petroleo/40 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-petroleo",
-                index === currentIndex ? "bg-petroleo" : "bg-transparent",
+                "block h-2.5 w-2.5 rounded-full border border-accent/50 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+                index === currentIndex ? "bg-accent" : "bg-transparent",
               ]}
             />
           </li>
@@ -50,7 +50,7 @@ const nextRoute = CARD_ROUTES[currentIndex + 1] ?? null;
 
     <a
       class:list={[
-        "pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-petroleo/25 bg-white/90 text-lg text-petroleo shadow-sm backdrop-blur focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-petroleo md:h-11 md:w-11 md:text-xl",
+        "pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-accent/35 bg-white/90 text-lg text-petroleo shadow-sm backdrop-blur focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:h-11 md:w-11 md:text-xl",
         !nextRoute && "pointer-events-none opacity-30",
       ]}
       aria-label="Ir a tarjeta siguiente"

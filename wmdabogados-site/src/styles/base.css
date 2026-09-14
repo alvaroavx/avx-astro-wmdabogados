@@ -48,12 +48,24 @@
   --font-accent: "Code", "MuseoSansCyrl", system-ui, sans-serif;
 
   /* Colores */
-  --c-brand: #004050;
-  --c-ink: #111827;
-  --c-muted: #6b7280;
-  --c-bg: #f3f4f6;
+  --c-brand: #0d5c63;
+  --c-brand-rgb: 13 92 99;
+  --c-brand-hover: #13717a;
+  --c-brand-active: #083c42;
+  --c-accent: #c8744f;
+  --c-accent-rgb: 200 116 79;
+  --c-accent-strong: #a75334;
+  --c-accent-soft: #e7b39a;
+  --c-accent-wash: #f5e4dc;
+  --c-ink: #1d2328;
+  --c-muted: #5f6b73;
+  --c-bg: #f7f5f2;
   --c-card: #ffffff;
-  --c-border: rgba(0, 64, 80, 0.18);
+  --c-subtle: #eef3f1;
+  --c-border: #d9d7d2;
+  --c-border-strong: #b8b5ad;
+  --c-success: #1f7a4d;
+  --c-error: #b42318;
 
   /* Radio y sombra */
   --r-card: 18px;
@@ -136,7 +148,12 @@ body {
    4) Elementos HTML base
    ========================================================= */
 a {
-  @apply text-petroleo hover:text-petroleo-light transition-colors;
+  color: var(--c-brand);
+  @apply transition-colors;
+}
+
+a:hover {
+  color: var(--c-accent-strong);
 }
 
 h1,
@@ -163,7 +180,16 @@ h3 {
 input,
 select,
 textarea {
-  @apply w-full rounded-md border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-petroleo;
+  @apply w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2;
+  border-color: var(--c-border);
+  background: var(--c-card);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--c-accent);
+  --tw-ring-color: var(--c-accent-soft);
 }
 
 footer p,
@@ -189,11 +215,40 @@ footer a {
 
 /* Variantes legacy (usadas en varias vistas) */
 .btn-primary {
-  @apply bg-petroleo text-white hover:bg-petroleo-light;
+  background: var(--c-brand);
+  color: #fff;
+  box-shadow: inset 0 -2px 0 rgb(var(--c-accent-rgb) / 0.55);
+}
+
+.btn-primary:hover {
+  background: var(--c-brand-hover);
+  color: #fff;
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid var(--c-accent-soft);
+  outline-offset: 2px;
+}
+
+.btn-primary:active {
+  background: var(--c-brand-active);
 }
 
 .btn-secondary {
-  @apply border-petroleo bg-white text-petroleo hover:bg-gray-100;
+  border-color: var(--c-border-strong);
+  background: var(--c-card);
+  color: var(--c-brand);
+}
+
+.btn-secondary:hover {
+  border-color: var(--c-accent);
+  background: var(--c-accent-wash);
+  color: var(--c-brand-active);
+}
+
+.btn-secondary:focus-visible {
+  outline: 3px solid var(--c-accent-soft);
+  outline-offset: 2px;
 }
 
 /* Variantes tokenizadas */

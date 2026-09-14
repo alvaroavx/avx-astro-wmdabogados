@@ -31,7 +31,7 @@ const isHome = currentPath === "/";
       crossorigin="anonymous"
     />
   </head>
-  <body class="m-0 h-full bg-gray-50 text-gray-900 antialiased">
+  <body class="m-0 h-full bg-surface-canvas text-gray-900 antialiased">
     <a href="#card-content" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 rounded-md bg-petroleo px-3 py-2 text-white">
       Saltar al contenido principal
     </a>
@@ -45,7 +45,7 @@ const isHome = currentPath === "/";
       <header
         class:list={[
           "z-20 flex h-[56px] items-center justify-between gap-3 px-4 text-white md:h-[72px] md:px-8",
-          isHome ? "bg-[#0F4C5C]" : "absolute inset-x-0 top-0 bg-[#0F4C5C]/72 backdrop-blur-sm",
+          isHome ? "bg-brand" : "absolute inset-x-0 top-0 bg-brand/72 backdrop-blur-sm",
         ]}
       >
         <a href="/" class="brand-wordmark h-full text-white hover:text-white" aria-label="Ir a inicio">
@@ -59,7 +59,7 @@ const isHome = currentPath === "/";
               href={route.path}
               class:list={[
                 "rounded-full px-3 py-1 text-xs font-medium text-white/95 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:text-sm",
-                currentPath === route.path ? "bg-white/20" : "hover:bg-white/15",
+                currentPath === route.path ? "bg-accent-strong text-white" : "hover:bg-white/15",
               ]}
             >
               {route.shortLabel}
@@ -75,13 +75,13 @@ const isHome = currentPath === "/";
         <CardNavigation currentPathname={currentPath} />
       </main>
 
-      <footer class="z-10 flex items-center justify-center bg-[#0F4C5C] px-4 text-center text-xs text-white md:text-sm">
+      <footer class="z-10 flex items-center justify-center bg-brand px-4 text-center text-xs text-white md:text-sm">
         <p class="max-w-6xl">
           Dirección: Próximamente | Teléfono: (56) 2 2415 9171 | Correo: contacto@wmd.cl
         </p>
       </footer>
 
-      <div class="z-10 flex items-center justify-center bg-[#176D7A] px-3 text-center text-[11px] text-white md:text-xs">
+      <div class="z-10 flex items-center justify-center bg-brand-hover px-3 text-center text-[11px] text-white md:text-xs">
         <p>
           <a href="https://avx.cl/" target="_blank" rel="noopener noreferrer" class="text-white underline underline-offset-2 hover:text-white">
             Desarrollado por AVX Informática
@@ -97,7 +97,7 @@ const isHome = currentPath === "/";
           "text-white border-bottom border-white border-opacity-25",
           isHome ? "bg-petroleo" : "position-absolute top-0 start-0 end-0 z-3",
         ]}
-        style={isHome ? undefined : "background: rgba(0, 64, 80, 0.72); backdrop-filter: blur(6px);"}
+        style={isHome ? undefined : "background: rgb(var(--c-brand-rgb) / 0.72); backdrop-filter: blur(6px);"}
       >
         <div class="container-fluid py-3 text-center">
           <a href="/" class="d-inline-block text-white text-decoration-none fw-bold fs-5">WMD CONSULTORES</a>
@@ -107,8 +107,9 @@ const isHome = currentPath === "/";
                 href={route.path}
                 class:list={[
                   "btn btn-sm rounded-pill text-nowrap",
-                  currentPath === route.path ? "btn-light text-petroleo fw-semibold" : "btn-outline-light",
+                  currentPath === route.path ? "fw-semibold text-white" : "btn-outline-light",
                 ]}
+                style={currentPath === route.path ? "background: var(--c-accent-strong); border-color: var(--c-accent-strong);" : undefined}
               >
                 {route.shortLabel}
               </a>
@@ -129,7 +130,7 @@ const isHome = currentPath === "/";
         </div>
       </footer>
 
-      <div class="bg-[#176D7A] py-2 text-center text-[11px] text-white">
+      <div class="bg-brand-hover py-2 text-center text-[11px] text-white">
         <a href="https://avx.cl/" target="_blank" rel="noopener noreferrer" class="text-white underline underline-offset-2">Desarrollado por AVX Informática</a>
         {" "}© 2026 Todos los derechos reservados.
       </div>
@@ -161,9 +162,9 @@ const isHome = currentPath === "/";
               const isActive = button.getAttribute("data-tab-target") === id;
               button.setAttribute("aria-selected", String(isActive));
               button.setAttribute("tabindex", isActive ? "0" : "-1");
-              button.classList.toggle("bg-petroleo", isActive);
+              button.classList.toggle("bg-accent-strong", isActive);
               button.classList.toggle("text-white", isActive);
-              button.classList.toggle("bg-petroleo/10", !isActive);
+              button.classList.toggle("bg-accent-wash", !isActive);
               button.classList.toggle("text-petroleo", !isActive);
             });
 
