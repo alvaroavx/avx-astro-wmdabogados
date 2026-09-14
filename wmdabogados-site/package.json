@@ -17,5 +17,6 @@
     "autoprefixer": "^10.4.21",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.17"
-  }
+  },
+  "packageManager": "npm@9.6.5+sha256.e62d1b7081f6088ce23955e4d740f0b9b051c4611dbec8c81825289e62ee1edf"
 }
