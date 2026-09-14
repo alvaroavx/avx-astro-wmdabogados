@@ -1,10 +1,14 @@
-# Astro Starter Kit: Basics
+# WMD Consultores — sitio Astro
 
 ```sh
 npm create astro@latest -- --template basics
 ```
 
 > 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+
+## Documentación IA First
+
+El sitio real está en `wmdabogados-site/`. Consulte [docs/README.md](docs/README.md) para arquitectura, rutas, seguridad, límites del formulario y guía para agentes; el README operativo específico está en `wmdabogados-site/README.md`.
 
 ## 🚀 Project Structure
 
