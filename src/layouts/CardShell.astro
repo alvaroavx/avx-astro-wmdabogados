@@ -11,7 +11,7 @@ const {title, description} = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" />
-    <SEO title={title} description={description} url={new URL(Astro.url.pathname, "https://wmdabogados.cl").href} />
+    <SEO title={title} description={description} url={new URL(Astro.url.pathname, Astro.site).href} />
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -21,7 +21,7 @@ const {title, description} = Astro.props;
       <div class="wrap">
         <span>© {new Date().getFullYear()} WMD Consultores</span>
         <a href={BROCHURE_URL} download>Folleto institucional (PDF) ↓</a>
-        <a href="https://avx.cl/?utm_source=wmd_consultores&utm_medium=referral&utm_campaign=sitio_institucional&utm_content=footer">Desarrollado por AVX</a>
+        <a rel="sponsored" href="https://avx.cl/?utm_source=wmd&utm_medium=referral&utm_campaign=portfolio_avx&utm_content=footer">Desarrollado por AVX</a>
       </div>
     </footer>
   </body>

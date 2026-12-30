@@ -6,17 +6,23 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "check": "astro check",
+    "test": "node --test tests/contact.test.mjs && node tests/browser.mjs",
+    "verify": "npm run check && npm run build && node scripts/validate.mjs && npm test"
   },
   "dependencies": {
-    "astro": "^5.13.5"
+    "astro": "7.5.5"
   },
   "devDependencies": {
-    "@astrojs/tailwind": "^6.0.2",
-    "@types/node": "^24.3.1",
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^3.4.17"
+    "@astrojs/check": "0.9.12",
+    "@types/node": "24.3.1",
+    "parse5": "8.1.1",
+    "playwright": "1.66.1",
+    "typescript": "6.0.3"
   },
-  "packageManager": "npm@9.6.5+sha256.e62d1b7081f6088ce23955e4d740f0b9b051c4611dbec8c81825289e62ee1edf"
+  "packageManager": "npm@11.19.1",
+  "engines": {
+    "node": ">=22.23.4"
+  }
 }

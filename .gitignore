@@ -21,3 +21,13 @@ pnpm-debug.log*
 .idea/
 
 /.codex
+
+.dev.vars*
+.env.local
+.env.*.local
+.wrangler/
+
+.env
+.env.*
+!.env.example
+worker/wrangler.private.jsonc

@@ -2,10 +2,11 @@
 const {
   title = "WMD Consultores",
   description = "Firma de abogados en Chile que transmite confianza, ética y excelencia.",
-  url = "https://wmdabogados.cl",
+  url = "https://wmd.cl",
 } = Astro.props;
 ---
 
+<link rel="canonical" href={url} />
 <title>{title}</title>
 <meta name="description" content={description} />
 
@@ -14,20 +15,20 @@ const {
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={url} />
-<meta property="og:image" content="https://wmdabogados.cl/images/logo-verde.png" />
+<meta property="og:image" content="https://wmd.cl/images/logo-verde.png" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-<meta name="twitter:image" content="https://wmdabogados.cl/images/logo-verde.png" />
+<meta name="twitter:image" content="https://wmd.cl/images/logo-verde.png" />
 
 <!-- JSON-LD básico: LegalService -->
 <script type="application/ld+json" set:html={JSON.stringify({
   "@context": "https://schema.org",
   "@type": "LegalService",
   "name": "WMD Consultores",
-  "url": url,
+  "url": Astro.site?.href,
   "areaServed": "CL",
-  "logo": "https://wmdabogados.cl/images/logo-verde.png"
+  "logo": "https://wmd.cl/images/logo-verde.png"
 })}></script>

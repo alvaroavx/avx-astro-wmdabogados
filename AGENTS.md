@@ -15,7 +15,11 @@ Sitio institucional Astro de WMD Consultores con cinco rutas públicas. Lee `REA
 
 ## Invariantes
 
-- Toda ruta nueva debe tener página y entrada correspondiente en `CARD_ROUTES`.
-- El formulario actual solo valida en cliente; no afirmes ni implementes envío real sin contrato de backend.
+- Toda ruta comercial nueva debe tener página y entrada correspondiente en `CARD_ROUTES`.
+- Respetar el contrato de worker/index.mjs. Nunca afirmar entrega sin evidencia del buzón.
 - No introduzcas secretos ni datos de contacto adicionales en scripts cliente.
 - Ejecuta `npm run build` desde la raíz y actualiza la documentación afectada.
+
+## AVX Astro Standard 1.0
+
+Leer [operación vigente](docs/ESTANDAR.md) antes de editar. Preservar el diseño y los cambios locales. Ejecutar npm run verify y revisar el diff. No desplegar sin autorización.

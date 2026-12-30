@@ -1,3 +1,5 @@
+> Documento anterior a la modernización. Para versión, contenido, contacto, seguridad y pruebas consultar [la guía vigente](ESTANDAR.md).
+
 # Documentación IA First — WMD Consultores
 
 Última revisión documental: 2026-12-30. Estado: reconstruido desde el repositorio; el código es la fuente final de verdad.

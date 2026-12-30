@@ -1,4 +1,5 @@
 ---
+import ContactGate from '../components/ContactGate.astro';
 import CardShell from "../layouts/CardShell.astro";
 import { BROCHURE_URL } from "../utils/cards";
 import { team } from "../utils/team";
@@ -19,25 +20,16 @@ import { team } from "../utils/team";
         <div class="contact"><strong>{name}</strong><br /><a href={`mailto:${email}`}>{email}</a></div>
       ))}
       <details>
-        <summary>Formulario de demostración</summary>
-        <p>Esta prueba solo valida los campos en su navegador. Use datos ficticios. Para enviar una consulta, utilice el teléfono o los correos del equipo.</p>
-        <form method="dialog">
-          <label>Nombre<input required /></label>
-          <label>Correo<input type="email" required /></label>
-          <label>Mensaje<textarea rows="4" required></textarea></label>
-          <button class="button">Validar datos</button>
-          <p role="status"></p>
-        </form>
+        <summary>Enviar una consulta</summary>
+        <p>Para el primer contacto, evita incluir antecedentes confidenciales de tu caso.</p>
+        <form method="post" data-contact>
+  <label>Nombre<input name="name" autocomplete="name" maxlength="100" required /></label>
+  <label>Correo<input name="email" autocomplete="email" type="email" maxlength="254" required /></label>
+  <label>Mensaje<textarea name="message" maxlength="3000" rows="4" required></textarea></label>
+  <button type="submit" class="button" disabled>Enviar mensaje</button>
+  <ContactGate />
+</form>
       </details>
     </div>
   </section>
 </CardShell>
-<script>
-  const form = document.querySelector("form")!;
-  const status = form.querySelector('[role="status"]')!;
-  form.addEventListener("input", () => status.textContent = "");
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    status.textContent = "Campos válidos. No se ha enviado ningún mensaje.";
-  });
-</script>

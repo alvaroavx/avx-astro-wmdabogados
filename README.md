@@ -1,5 +1,7 @@
 # WMD Consultores — sitio Astro
 
+[AVX Astro Standard 1.0 · arquitectura, pruebas y publicación](docs/ESTANDAR.md) es la guía vigente.
+
 ## Guía humana
 
 ### Qué es, para qué sirve y quiénes lo usan
@@ -8,14 +10,14 @@ Este es el repositorio del sitio institucional de **WMD Consultores**. Sirve par
 
 ### Qué contiene y cómo trabaja
 
-El sitio real vive en la raíz del repositorio e incluye Astro, componentes de presentación y navegación, estilos Tailwind, páginas institucionales y activos públicos como el folleto. Astro genera páginas estáticas para inicio, nosotros, equipo, áreas y contacto. El formulario de contacto actualmente valida en el navegador y confirma que no hubo envío: no hay backend, API, persistencia, autenticación ni envío real de datos.
+El sitio real vive en la raíz del repositorio e incluye Astro, componentes de presentación y navegación, CSS nativo, páginas institucionales y activos públicos como el folleto. Astro genera páginas estáticas para inicio, nosotros, equipo, áreas y contacto. El formulario de contacto actualmente valida en el navegador y confirma que no hubo envío: no hay backend, API, persistencia, autenticación ni envío real de datos.
 
 ### Funcionalidades y tareas que resuelve
 
 - Presentar el mensaje institucional y la navegación de WMD Consultores.
 - Mostrar información de nosotros, equipo y áreas de práctica.
 - Entregar materiales públicos disponibles, incluido el folleto.
-- Guiar al visitante hacia contacto con una interfaz de formulario demostrativa.
+- Guiar al visitante hacia contacto con un formulario administrado con alternativa directa.
 - Generar un artefacto estático listo para alojarse tras ejecutar el build.
 
 ### Trazabilidad humana
@@ -26,7 +28,7 @@ El sitio real vive en la raíz del repositorio e incluye Astro, componentes de p
 
 ### Qué puede mejorar y oportunidades
 
-La oportunidad más importante es convertir el contacto en un flujo real y seguro: definir receptor, tratamiento de datos personales, validación servidor, antispam, confirmación y monitoreo. También faltan pruebas, CI, especificación de hosting/TLS/CSP, analítica y criterios de accesibilidad/contenido editorial. La documentación técnica y los límites de riesgo están en [docs/README.md](docs/README.md), especialmente [seguridad](docs/09-security.md), [riesgos](docs/18-risks.md) y [desarrollo](docs/11-development.md).
+Antes de habilitar el envío, verificar receptor, privacidad y recepción real.
 
 ## Comandos
 
@@ -34,7 +36,7 @@ Ejecute los comandos desde la raíz del repositorio:
 
 | Comando | Acción |
 | --- | --- |
-| `npm install` | Instala dependencias del sitio. |
+| `npm ci` | Instala dependencias del sitio. |
 | `npm run dev` | Inicia el entorno local de Astro. |
 | `npm run build` | Genera el sitio estático en `dist/`. |
 | `npm run preview` | Previsualiza el build generado. |

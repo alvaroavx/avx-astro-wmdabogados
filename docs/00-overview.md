@@ -1,3 +1,5 @@
+> Antecedente histórico. Para editar, probar o publicar seguir [la guía vigente](ESTANDAR.md).
+
 # Overview
 
 Última revisión documental: 2026-12-30. Estado: reconstruido desde implementación.

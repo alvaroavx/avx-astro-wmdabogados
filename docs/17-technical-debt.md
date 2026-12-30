@@ -1,3 +1,5 @@
+> Antecedente histórico. Para editar, probar o publicar seguir [la guía vigente](ESTANDAR.md).
+
 # Deuda técnica
 
 Última revisión documental: 2026-12-30.
