@@ -1,6 +1,6 @@
 # Documentación IA First — WMD Consultores
 
-Última revisión documental: 2026-09-14. Estado: reconstruido desde el repositorio; el código es la fuente final de verdad.
+Última revisión documental: 2026-12-30. Estado: reconstruido desde el repositorio; el código es la fuente final de verdad.
 
 | Objetivo | Ruta sugerida |
 |---|---|

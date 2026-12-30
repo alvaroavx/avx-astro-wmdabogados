@@ -1,0 +1,81 @@
+---
+import CardShell from "../../layouts/CardShell.astro";
+
+const areas = [
+  {
+    id: "bancario",
+    title: "Derecho Bancario y Financiero",
+    items: [
+      "Tramitación y obtención de licencias bancarias, constitución de agencias o sucursales de bancos extranjeros, organización y establecimiento de oficinas de representación.",
+      "Concentración bancaria, fusiones y tomas de control, apertura de oficinas o filiales en el extranjero.",
+      "Operaciones bancarias activas, pasivas y neutras, así como servicios bancarios y financieros en general.",
+      "Transacciones con productos derivados, tanto en el mercado doméstico como en el internacional.",
+    ],
+  },
+  {
+    id: "mercado-valores",
+    title: "Derecho de Mercado de Valores",
+    items: [
+      "Oferta Pública de Valores, emisión y colocación de bonos u otros títulos de deuda, intermediación de valores y securitización de activos.",
+      "Compensación de instrumentos financieros, tomas de control y ofertas públicas de adquisición de acciones.",
+      "Fondos Mutuos de inversión y privados; administración y gestión de carteras, inversiones en mercado doméstico y extranjero.",
+      "Protección de información corporativa, deber de reserva e información privilegiada.",
+    ],
+  },
+  {
+    id: "cumplimiento",
+    title: "Cumplimiento",
+    items: [
+      "Regulación financiera sobre libre competencia.",
+      "Responsabilidad penal de las personas jurídicas y de mercados de valores y capitales.",
+      "Prevención de lavado de activos y blanqueo de capitales.",
+    ],
+  },
+  {
+    id: "comercial",
+    title: "Derecho Comercial, Empresarial & Concursal",
+    items: [
+      "Creación, organización, fusión, división, adquisición, venta, disolución y liquidación de empresas, sociedades y vehículos de negocios.",
+      "Gobierno corporativo, sesiones de directorio, deberes fiduciarios, juntas de accionistas, hechos esenciales y reporte de información.",
+      "Inversión extranjera, operaciones de cambios internacionales y cumplimiento de normativa del Banco Central y superintendencias del área económica.",
+      "Acuerdos de reorganización y procedimientos concursales, solicitudes de bancarrota personal o empresarial, acuerdos de repactación y otros asuntos concursales.",
+    ],
+  },
+  {
+    id: "judicial",
+    title: "Judicial & Arbitraje",
+    items: [
+      "Defensa y representación ante tribunales judiciales de todo tipo.",
+      "Representación ante autoridades administrativas.",
+      "Arbitraje institucional o convencional.",
+    ],
+  },
+  {
+    id: "civil",
+    title: "Derecho Civil",
+    items: [
+      "Asuntos inmobiliarios, servidumbres, usufructos, hipotecas, garantías mobiliarias, negociación y sindicación de créditos, project finance y redacción de contratos.",
+      "Consultoría en regímenes patrimoniales, convenciones prenupciales y liquidación de sociedades conyugales y regímenes de participación en los gananciales.",
+      "Planificación sucesoria, redacción de testamentos, donaciones y particiones convencionales o judiciales.",
+    ],
+  },
+];
+---
+<CardShell title="Áreas de práctica | WMD Consultores" description="Servicios de derecho bancario, financiero, comercial y civil, mercado de valores, cumplimiento, litigios y arbitraje.">
+  <section class="wrap page split">
+    <div>
+      <p class="kicker">Servicios jurídicos</p>
+      <h1>Áreas de práctica</h1>
+      <img class="landscape" src="/images/areas.webp" alt="" />
+    </div>
+    <div class="rows">
+      {areas.map(({id, title, items}) => (
+        <details id={id}>
+          <summary>{title}</summary>
+          <ul>{items.map(item => <li>{item}</li>)}</ul>
+        </details>
+      ))}
+      <a class="button" href="/contacto">Contactar a la firma →</a>
+    </div>
+  </section>
+</CardShell>

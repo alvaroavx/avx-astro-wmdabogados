@@ -8,7 +8,7 @@ Este es el repositorio del sitio institucional de **WMD Consultores**. Sirve par
 
 ### Qué contiene y cómo trabaja
 
-El sitio real vive en `wmdabogados-site/` e incluye Astro, componentes de tarjetas y navegación, estilos Tailwind, páginas institucionales y activos públicos como el folleto. Astro genera páginas estáticas para inicio, nosotros, equipo, áreas y contacto. El formulario de contacto actualmente valida en el navegador y muestra una respuesta simulada: no hay backend, API, persistencia, autenticación ni envío real de datos.
+El sitio real vive en la raíz del repositorio e incluye Astro, componentes de presentación y navegación, estilos Tailwind, páginas institucionales y activos públicos como el folleto. Astro genera páginas estáticas para inicio, nosotros, equipo, áreas y contacto. El formulario de contacto actualmente valida en el navegador y confirma que no hubo envío: no hay backend, API, persistencia, autenticación ni envío real de datos.
 
 ### Funcionalidades y tareas que resuelve
 
@@ -30,7 +30,7 @@ La oportunidad más importante es convertir el contacto en un flujo real y segur
 
 ## Comandos
 
-Ejecute los comandos desde `wmdabogados-site/`:
+Ejecute los comandos desde la raíz del repositorio:
 
 | Comando | Acción |
 | --- | --- |
@@ -41,4 +41,4 @@ Ejecute los comandos desde `wmdabogados-site/`:
 
 ## Documentación IA First
 
-La guía técnica para agentes está en [docs/README.md](docs/README.md). Úsela para arquitectura, rutas, límites del formulario y cambios seguros; el README operativo específico está en [wmdabogados-site/README.md](wmdabogados-site/README.md).
+La guía técnica para agentes está en [docs/README.md](docs/README.md). Úsela para arquitectura, rutas, límites del formulario y cambios seguros. Consulte también la [guía de edición](README-cards.md).

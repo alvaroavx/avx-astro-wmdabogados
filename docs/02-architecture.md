@@ -1,6 +1,6 @@
 # Arquitectura
 
-Última revisión documental: 2026-09-14. Estado: reconstruido desde código.
+Última revisión documental: 2026-12-30. Estado: reconstruido desde código.
 
 ```mermaid
 flowchart LR
@@ -11,4 +11,4 @@ flowchart LR
   P --> A[Assets públicos, PDFs y fuentes]
 ```
 
-Astro construye archivos estáticos. `CardShell` contiene el layout y JavaScript inline para tabs y autoajuste de texto. El componente de navegación calcula anterior/siguiente desde `CARD_ROUTES`. No hay servidor de aplicación, API ni estado compartido.
+Astro genera cinco páginas estáticas con un único layout adaptable. CardNavigation recorre CARD_ROUTES y marca la ruta activa. Áreas y Equipo usan elementos nativos details y summary. Equipo y Contacto leen los perfiles desde src/utils/team.ts durante la generación. Solo la demostración de contacto necesita JavaScript. No hay servidor de aplicación ni API.

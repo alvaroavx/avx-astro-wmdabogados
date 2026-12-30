@@ -1,0 +1,25 @@
+---
+import CardShell from "../../layouts/CardShell.astro";
+
+import { team } from "../../utils/team";
+---
+<CardShell title="Equipo | WMD Consultores" description="Trayectoria y datos de contacto de los profesionales de WMD Consultores.">
+  <section class="wrap page">
+    <p class="kicker">WMD Consultores</p>
+    <h1>Nuestro equipo</h1>
+    {team.map(({id,name,role,title,email,bio}) => (
+      <article class="profile" id={id}>
+        <img src={`/images/${id}.webp`} alt="" />
+        <div>
+          <h2>{name}</h2>
+          <p>{title} · {role}</p>
+          <a href={`mailto:${email}`}>{email}</a>
+          <details>
+            <summary>Trayectoria profesional</summary>
+            {bio.split("\n").map(paragraph => <p>{paragraph}</p>)}
+          </details>
+        </div>
+      </article>
+    ))}
+  </section>
+</CardShell>

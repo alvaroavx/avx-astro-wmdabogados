@@ -1,9 +1,8 @@
 # Desarrollo
 
-Última revisión documental: 2026-09-14. Comandos declarados, no certificados en esta revisión.
+Última revisión documental: 2026-12-30. Ejecutar desde la raíz.
 
 ```bash
-cd wmdabogados-site
 npm install
 npm run dev
 npm run build

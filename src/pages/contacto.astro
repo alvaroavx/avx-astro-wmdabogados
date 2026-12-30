@@ -1,0 +1,43 @@
+---
+import CardShell from "../layouts/CardShell.astro";
+import { BROCHURE_URL } from "../utils/cards";
+import { team } from "../utils/team";
+---
+<CardShell title="Contacto | WMD Consultores" description="Teléfono de la firma y correos profesionales del equipo de WMD Consultores.">
+  <section class="wrap page split">
+    <div>
+      <p class="kicker">WMD Consultores</p>
+      <h1>Contacto</h1>
+      <p class="lead">Para consultas, llame a la firma o escriba directamente a un integrante del equipo.</p>
+      <a class="phone" href="tel:+56224159171">+56 2 2415 9171</a>
+      <p>Nos estamos trasladando a otra oficina. Pronto informaremos nuestra nueva dirección.</p>
+      <a href={BROCHURE_URL} download>Descargar folleto institucional (PDF) ↓</a>
+    </div>
+    <div>
+      <h2>Correos del equipo</h2>
+      {team.map(({name,email}) => (
+        <div class="contact"><strong>{name}</strong><br /><a href={`mailto:${email}`}>{email}</a></div>
+      ))}
+      <details>
+        <summary>Formulario de demostración</summary>
+        <p>Esta prueba solo valida los campos en su navegador. Use datos ficticios. Para enviar una consulta, utilice el teléfono o los correos del equipo.</p>
+        <form method="dialog">
+          <label>Nombre<input required /></label>
+          <label>Correo<input type="email" required /></label>
+          <label>Mensaje<textarea rows="4" required></textarea></label>
+          <button class="button">Validar datos</button>
+          <p role="status"></p>
+        </form>
+      </details>
+    </div>
+  </section>
+</CardShell>
+<script>
+  const form = document.querySelector("form")!;
+  const status = form.querySelector('[role="status"]')!;
+  form.addEventListener("input", () => status.textContent = "");
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    status.textContent = "Campos válidos. No se ha enviado ningún mensaje.";
+  });
+</script>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>WMD Consultores</title>
+  <style>
+    path { fill: #083c42 }
+    @media (prefers-color-scheme: dark) { path { fill: #f7f5f2 } }
+  </style>
+  <path d="M0 10h19v3h-4l10 28 5-14-5-14h-4v-3h20v3h-5l10 28 9-26q1-2-5-2v-3h14v3q-4 0-5 4L45 55h-4L32 32l-9 23h-4L4 15q-1-2-4-2Z"/>
+</svg>
