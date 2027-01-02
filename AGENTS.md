@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> Reglas comunes de la torre de control: `~/Code/AVX/AGENTS.md` (se aplican además de este archivo; ante conflicto manda la regla específica de este repo).
+
 ## Propósito
 
 Sitio institucional Astro de WMD Consultores con cinco rutas públicas. Lee `README.md`, `docs/README.md`, `docs/02-architecture.md` y `docs/09-security.md` antes de modificarlo.
